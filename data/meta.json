@@ -122,7 +122,9 @@
     },
     {
       "slug": "hw13",
-      "content": { "published": false },
+      "title": "第十三次作业",
+      "due": "2026-12-18T12:00:00+08:00",
+      "content": { "published": true },
       "answer": { "published": false, "requiresSubmission": false }
     },
     {
